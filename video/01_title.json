@@ -1,0 +1,12 @@
+{
+  "width": 1280,
+  "height": 720,
+  "clear_color": [15, 15, 35, 255],
+  "commands": [
+    {"type": "shader", "name": "gradient", "params": {"p0": 0.0}, "palette": ["#0F0F23", "#1a1a4e"]},
+    {"type": "draw_rect", "x": 290, "y": 200, "w": 700, "h": 200, "color": [20, 20, 50, 200]},
+    {"type": "text", "text": "SoftGPU", "x": 440, "y": 230, "color": [120, 200, 255, 255], "scale": 6},
+    {"type": "text", "text": "CPU-based Software Renderer", "x": 370, "y": 330, "color": [180, 180, 200, 255], "scale": 2},
+    {"type": "text", "text": "No GPU. No Vulkan. Pure math.", "x": 410, "y": 500, "color": [100, 200, 100, 255], "scale": 2}
+  ]
+}

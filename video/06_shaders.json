@@ -1,0 +1,12 @@
+{
+  "width": 1280,
+  "height": 720,
+  "clear_color": [0, 0, 0, 255],
+  "commands": [
+    {"type": "shader", "name": "plasma"},
+    {"type": "draw_rect", "x": 0, "y": 0, "w": 1280, "h": 90, "color": [0, 0, 0, 200]},
+    {"type": "text", "text": "Built-in Shaders", "x": 370, "y": 30, "color": [120, 200, 255, 255], "scale": 4},
+    {"type": "draw_rect", "x": 0, "y": 640, "w": 1280, "h": 80, "color": [0, 0, 0, 200]},
+    {"type": "text", "text": "solid  gradient  checker  plasma  radial  mandelbrot  fire  rainbow", "x": 60, "y": 660, "color": [200, 200, 200, 255], "scale": 2}
+  ]
+}

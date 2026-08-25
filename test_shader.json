@@ -1,0 +1,13 @@
+{
+  "width": 640,
+  "height": 480,
+  "frames": 30,
+  "shader": "plasma",
+  "clear_color": [0, 0, 0, 255],
+  "commands": [
+    {
+      "type": "shader",
+      "name": "plasma"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+build/
+*.o
+softgpu
+softgpu_debug
+softgpu_asan
+softgpu_stripped
+*.avi
+*.exe
+video/frames/

@@ -1,0 +1,29 @@
+{
+  "width": 1280,
+  "height": 720,
+  "clear_color": [15, 15, 35, 255],
+  "commands": [
+    {"type": "text", "text": "Multi-threaded Rendering", "x": 280, "y": 40, "color": [120, 200, 255, 255], "scale": 4},
+    {"type": "text", "text": "Framebuffer split into tiles. Each tile = parallel job.", "x": 200, "y": 120, "color": [200, 200, 200, 255], "scale": 2},
+    {"type": "draw_rect", "x": 80, "y": 180, "w": 600, "h": 480, "color": [25, 25, 50, 255]},
+    {"type": "draw_line", "points": [[80, 340], [680, 340]], "color": [255, 255, 255, 60], "width": 1.0},
+    {"type": "draw_line", "points": [[80, 500], [680, 500]], "color": [255, 255, 255, 60], "width": 1.0},
+    {"type": "draw_line", "points": [[280, 180], [280, 660]], "color": [255, 255, 255, 60], "width": 1.0},
+    {"type": "draw_line", "points": [[480, 180], [480, 660]], "color": [255, 255, 255, 60], "width": 1.0},
+    {"type": "text", "text": "T0", "x": 160, "y": 240, "color": [255, 100, 100, 255], "scale": 3},
+    {"type": "text", "text": "T1", "x": 360, "y": 240, "color": [100, 255, 100, 255], "scale": 3},
+    {"type": "text", "text": "T2", "x": 560, "y": 240, "color": [100, 100, 255, 255], "scale": 3},
+    {"type": "text", "text": "T3", "x": 160, "y": 400, "color": [255, 255, 100, 255], "scale": 3},
+    {"type": "text", "text": "T4", "x": 360, "y": 400, "color": [255, 100, 255, 255], "scale": 3},
+    {"type": "text", "text": "T5", "x": 560, "y": 400, "color": [100, 255, 255, 255], "scale": 3},
+    {"type": "text", "text": "T6", "x": 160, "y": 560, "color": [200, 150, 255, 255], "scale": 3},
+    {"type": "text", "text": "T7", "x": 360, "y": 560, "color": [150, 255, 150, 255], "scale": 3},
+    {"type": "text", "text": "T8", "x": 560, "y": 560, "color": [255, 200, 100, 255], "scale": 3},
+    {"type": "text", "text": "POSIX pthreads", "x": 760, "y": 220, "color": [255, 200, 100, 255], "scale": 3},
+    {"type": "text", "text": "- Lock-free job queue", "x": 760, "y": 300, "color": [200, 200, 200, 255], "scale": 2},
+    {"type": "text", "text": "- Work-stealing scheduler", "x": 760, "y": 350, "color": [200, 200, 200, 255], "scale": 2},
+    {"type": "text", "text": "- Auto CPU core count", "x": 760, "y": 400, "color": [200, 200, 200, 255], "scale": 2},
+    {"type": "text", "text": "- Configurable tile size", "x": 760, "y": 450, "color": [200, 200, 200, 255], "scale": 2},
+    {"type": "text", "text": "- Deterministic output", "x": 760, "y": 500, "color": [200, 200, 200, 255], "scale": 2}
+  ]
+}

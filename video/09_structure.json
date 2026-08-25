@@ -1,0 +1,30 @@
+{
+  "width": 1280,
+  "height": 720,
+  "clear_color": [15, 15, 35, 255],
+  "commands": [
+    {"type": "shader", "name": "gradient", "palette": ["#1a1a4e", "#0F0F23"]},
+    {"type": "text", "text": "Project Structure", "x": 350, "y": 40, "color": [120, 200, 255, 255], "scale": 4},
+    {"type": "draw_rect", "x": 80, "y": 120, "w": 500, "h": 560, "color": [20, 20, 45, 230]},
+    {"type": "text", "text": "softgpu/", "x": 100, "y": 140, "color": [255, 255, 180, 255], "scale": 2},
+    {"type": "text", "text": " include/", "x": 100, "y": 180, "color": [180, 200, 255, 255], "scale": 2},
+    {"type": "text", "text": "   sg_math.h", "x": 120, "y": 210, "color": [150, 150, 180, 255], "scale": 2},
+    {"type": "text", "text": "   sg_device.h", "x": 120, "y": 240, "color": [150, 150, 180, 255], "scale": 2},
+    {"type": "text", "text": "   sg_command.h", "x": 120, "y": 270, "color": [150, 150, 180, 255], "scale": 2},
+    {"type": "text", "text": "   sg_pipeline.h", "x": 120, "y": 300, "color": [150, 150, 180, 255], "scale": 2},
+    {"type": "text", "text": "   sg_shader.h", "x": 120, "y": 330, "color": [150, 150, 180, 255], "scale": 2},
+    {"type": "text", "text": "   sg_framebuffer.h", "x": 120, "y": 360, "color": [150, 150, 180, 255], "scale": 2},
+    {"type": "text", "text": "   sg_threadpool.h", "x": 120, "y": 390, "color": [150, 150, 180, 255], "scale": 2},
+    {"type": "text", "text": "   sg_json.h", "x": 120, "y": 420, "color": [150, 150, 180, 255], "scale": 2},
+    {"type": "text", "text": "   sg_font.h", "x": 120, "y": 450, "color": [150, 150, 180, 255], "scale": 2},
+    {"type": "text", "text": " src/", "x": 100, "y": 490, "color": [180, 200, 255, 255], "scale": 2},
+    {"type": "text", "text": "   main.c  device.c  command.c", "x": 120, "y": 520, "color": [150, 150, 180, 255], "scale": 2},
+    {"type": "text", "text": "   rasterizer.c  shader_interp.c", "x": 120, "y": 550, "color": [150, 150, 180, 255], "scale": 2},
+    {"type": "text", "text": "   threadpool.c  font.c  ...", "x": 120, "y": 580, "color": [150, 150, 180, 255], "scale": 2},
+    {"type": "text", "text": " Makefile", "x": 100, "y": 620, "color": [180, 200, 255, 255], "scale": 2},
+    {"type": "text", "text": "~2500 lines of C", "x": 700, "y": 200, "color": [255, 200, 100, 255], "scale": 3},
+    {"type": "text", "text": "Zero external deps", "x": 700, "y": 280, "color": [100, 255, 150, 255], "scale": 3},
+    {"type": "text", "text": "make && ./softgpu", "x": 700, "y": 380, "color": [200, 200, 200, 255], "scale": 3},
+    {"type": "text", "text": "render scene.json", "x": 700, "y": 440, "color": [200, 200, 200, 255], "scale": 3}
+  ]
+}

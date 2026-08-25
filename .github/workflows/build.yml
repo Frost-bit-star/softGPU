@@ -1,0 +1,42 @@
+name: Build & Render Video
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y gcc make python3-pip
+          pip install Pillow
+
+      - name: Build softgpu
+        run: make
+
+      - name: Render scene frames
+        run: |
+          mkdir -p video/frames
+          for f in video/0*.json video/1*.json; do
+            echo "Rendering $f ..."
+            ./softgpu render "$f" -o "video/frames/$(basename "$f" .json).png"
+          done
+
+      - name: Assemble explainer video
+        run: python3 video/make_video.py
+
+      - name: Assemble preview GIF
+        run: python3 video/make_preview_gif.py
+
+      - name: Upload video artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: softgpu-explainer
+          path: softgpu_explainer.avi

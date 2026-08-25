@@ -1,0 +1,13 @@
+{
+  "width": 1280,
+  "height": 720,
+  "clear_color": [15, 15, 35, 255],
+  "commands": [
+    {"type": "shader", "name": "gradient", "palette": ["#1a1a4e", "#0a0a20"]},
+    {"type": "draw_rect", "x": 240, "y": 180, "w": 800, "h": 200, "color": [15, 15, 40, 200]},
+    {"type": "text", "text": "SoftGPU", "x": 440, "y": 210, "color": [120, 200, 255, 255], "scale": 6},
+    {"type": "text", "text": "Real systems engineering", "x": 360, "y": 310, "color": [180, 180, 200, 255], "scale": 2},
+    {"type": "text", "text": "inside user space", "x": 410, "y": 350, "color": [180, 180, 200, 255], "scale": 2},
+    {"type": "text", "text": "make && ./softgpu render scene.json", "x": 290, "y": 480, "color": [100, 255, 150, 255], "scale": 2}
+  ]
+}

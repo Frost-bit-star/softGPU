@@ -1,0 +1,33 @@
+{
+  "width": 1280,
+  "height": 720,
+  "clear_color": [15, 15, 35, 255],
+  "commands": [
+    {"type": "text", "text": "Daily Usage", "x": 420, "y": 40, "color": [120, 200, 255, 255], "scale": 4},
+    {"type": "text", "text": "Render charts and dashboards", "x": 100, "y": 140, "color": [255, 200, 100, 255], "scale": 2},
+    {"type": "draw_rect", "x": 100, "y": 180, "w": 500, "h": 40, "color": [25, 25, 55, 255]},
+    {"type": "text", "text": "softgpu render chart.json -o chart.png", "x": 120, "y": 190, "color": [100, 255, 150, 255], "scale": 2},
+
+    {"type": "text", "text": "Generate animation frames", "x": 100, "y": 270, "color": [255, 200, 100, 255], "scale": 2},
+    {"type": "draw_rect", "x": 100, "y": 310, "w": 500, "h": 40, "color": [25, 25, 55, 255]},
+    {"type": "text", "text": "softgpu render scene.json --frames 120", "x": 120, "y": 320, "color": [100, 255, 150, 255], "scale": 2},
+
+    {"type": "text", "text": "Prototype shaders", "x": 100, "y": 400, "color": [255, 200, 100, 255], "scale": 2},
+    {"type": "draw_rect", "x": 100, "y": 440, "w": 500, "h": 40, "color": [25, 25, 55, 255]},
+    {"type": "text", "text": "softgpu render shader.json", "x": 120, "y": 450, "color": [100, 255, 150, 255], "scale": 2},
+
+    {"type": "text", "text": "Headless video generation", "x": 100, "y": 530, "color": [255, 200, 100, 255], "scale": 2},
+    {"type": "draw_rect", "x": 100, "y": 570, "w": 620, "h": 40, "color": [25, 25, 55, 255]},
+    {"type": "text", "text": "softgpu render s.json --frames 300 | nc host 9000", "x": 120, "y": 580, "color": [100, 255, 150, 255], "scale": 2},
+
+    {"type": "text", "text": "Features", "x": 750, "y": 140, "color": [200, 180, 255, 255], "scale": 3},
+    {"type": "text", "text": "- Zero dependencies", "x": 750, "y": 210, "color": [200, 200, 200, 255], "scale": 2},
+    {"type": "text", "text": "- Pure C11", "x": 750, "y": 260, "color": [200, 200, 200, 255], "scale": 2},
+    {"type": "text", "text": "- Deterministic", "x": 750, "y": 310, "color": [200, 200, 200, 255], "scale": 2},
+    {"type": "text", "text": "- Scriptable", "x": 750, "y": 360, "color": [200, 200, 200, 255], "scale": 2},
+    {"type": "text", "text": "- Debuggable", "x": 750, "y": 410, "color": [200, 200, 200, 255], "scale": 2},
+    {"type": "text", "text": "- Multi-threaded", "x": 750, "y": 460, "color": [200, 200, 200, 255], "scale": 2},
+    {"type": "text", "text": "- 8 built-in shaders", "x": 750, "y": 510, "color": [200, 200, 200, 255], "scale": 2},
+    {"type": "text", "text": "- PNG output", "x": 750, "y": 560, "color": [200, 200, 200, 255], "scale": 2}
+  ]
+}

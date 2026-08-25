@@ -1,0 +1,27 @@
+{
+  "width": 1280,
+  "height": 720,
+  "clear_color": [15, 15, 35, 255],
+  "commands": [
+    {"type": "text", "text": "JSON Scene Format", "x": 360, "y": 40, "color": [120, 200, 255, 255], "scale": 4},
+    {"type": "draw_rect", "x": 60, "y": 120, "w": 580, "h": 540, "color": [25, 25, 50, 255]},
+    {"type": "text", "text": "{", "x": 80, "y": 140, "color": [200, 180, 255, 255], "scale": 2},
+    {"type": "text", "text": "  width: 800,", "x": 100, "y": 180, "color": [255, 255, 180, 255], "scale": 2},
+    {"type": "text", "text": "  height: 600,", "x": 100, "y": 220, "color": [255, 255, 180, 255], "scale": 2},
+    {"type": "text", "text": "  shader: plasma,", "x": 100, "y": 260, "color": [180, 255, 180, 255], "scale": 2},
+    {"type": "text", "text": "  commands: [", "x": 100, "y": 300, "color": [255, 200, 180, 255], "scale": 2},
+    {"type": "text", "text": "    { type: shader }", "x": 120, "y": 340, "color": [180, 200, 255, 255], "scale": 2},
+    {"type": "text", "text": "    { type: draw_rect }", "x": 120, "y": 380, "color": [180, 200, 255, 255], "scale": 2},
+    {"type": "text", "text": "    { type: text }", "x": 120, "y": 420, "color": [180, 200, 255, 255], "scale": 2},
+    {"type": "text", "text": "    { type: triangles }", "x": 120, "y": 460, "color": [180, 200, 255, 255], "scale": 2},
+    {"type": "text", "text": "    { type: draw_line }", "x": 120, "y": 500, "color": [180, 200, 255, 255], "scale": 2},
+    {"type": "text", "text": "  ]", "x": 100, "y": 540, "color": [255, 200, 180, 255], "scale": 2},
+    {"type": "text", "text": "}", "x": 80, "y": 580, "color": [200, 180, 255, 255], "scale": 2},
+    {"type": "text", "text": "softgpu render scene.json", "x": 720, "y": 200, "color": [100, 255, 150, 255], "scale": 2},
+    {"type": "text", "text": "-o output.png", "x": 760, "y": 240, "color": [100, 255, 150, 255], "scale": 2},
+    {"type": "draw_rect", "x": 720, "y": 320, "w": 480, "h": 300, "color": [40, 20, 60, 255]},
+    {"type": "shader", "name": "plasma"},
+    {"type": "draw_rect", "x": 720, "y": 320, "w": 480, "h": 300, "color": [0, 0, 0, 180]},
+    {"type": "text", "text": "Rendered Output", "x": 820, "y": 440, "color": [255, 255, 255, 255], "scale": 2}
+  ]
+}
